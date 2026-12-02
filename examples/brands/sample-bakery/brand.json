@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": 1,
+  "slug": "sample-bakery",
+  "name": "샘플 베이커리 (가상 브랜드)",
+  "industry": null,
+  "description": "동네 천연발효빵 베이커리 | 매일 아침 굽는 사워도우와 주문 케이크",
+  "target_audience": "집 근처에서 건강한 빵을 찾는 30~40대 직장인과 아이 있는 가족 | 첨가물 없는 빵과 기념일 케이크를 미리 예약하고 싶은 고객",
+  "tone_keywords": "담백한 설명, 따뜻한 친절, 과장 없는 정직, 생활 밀착형 조언",
+  "risk_allowlist": null,
+  "persona": {
+    "brand_name": "샘플 베이커리 (가상 브랜드)",
+    "business_type": "천연발효빵·주문 케이크 베이커리",
+    "customer_persona": "집 근처에서 건강한 빵을 찾는 30~40대 직장인과 가족",
+    "customer_detail": "첨가물이 적은 빵을 원하고, 기념일 케이크는 미리 예약해 두고 싶은 고객",
+    "differentiator": "48시간 저온 발효 사워도우와 당일 생산·당일 판매 원칙",
+    "persona_age_gender": "30대 후반 제빵사",
+    "persona_job": "동네 베이커리 오너 셰프",
+    "persona_job_detail": "매일 새벽 반죽을 확인하고, 손님에게 빵 고르는 법과 보관법을 직접 알려 주는 제빵사",
+    "personality": "꼼꼼하고 친절한 이웃",
+    "style": "앞치마 차림의 소박하고 단정한 모습",
+    "relationship": "빵 고르는 법을 편하게 물어볼 수 있는 단골집 사장님"
+  },
+  "visual": {
+    "colors": {
+      "primary": {
+        "hex": "#5B3A29"
+      },
+      "secondary": {
+        "hex": "#FFF8F0"
+      },
+      "accent": {
+        "hex": "#E9C46A"
+      },
+      "secondary2": {
+        "hex": "#2A9D8F"
+      }
+    },
+    "typography": null,
+    "imagery": null
+  },
+  "logo": {
+    "selected": {
+      "path": "logo/sample-bakery-wordmark.svg",
+      "kind": "wordmark"
+    }
+  },
+  "cta": {
+    "enabled": false,
+    "문구": null,
+    "연락처": null
+  },
+  "related_posts": {
+    "enabled": false
+  },
+  "exported_at": "2026-09-08T00:00:00.000Z"
+}

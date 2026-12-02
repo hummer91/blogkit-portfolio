@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>blogkit 데모 — 2026-W49</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><div class="wrap">
+  <p class="eyebrow">blogkit 데모 실행 결과</p>
+  <h1>가상 브랜드 “샘플 베이커리”의 2026-W49 한 주</h1>
+  <p class="lead">글감 정찰부터 사람 승인, 원고 제작, 고객 결정, 발행 준비 검사까지 엔진을 한 번에 돌린 결과입니다.</p>
+  <p class="notice">가상의 데이터로 만든 데모입니다. 브랜드, 검색 결과, 모델 응답은 모두 지어낸 값이며 실존 업체와 관계없습니다. 모델·네이버 검색·이미지 호스팅 자리에는 가짜 어댑터가 들어 있고, 엔진 코드(채점, 승인 확인, 해시 도장, 카드 실측, 발행 준비 검사)는 그대로 실행됐습니다.</p>
+  <nav class="flow"><a href="#scout">1 글감 정찰</a><a href="#approval">2 사람 승인</a><a href="#drafts">3 원고 제작</a><a href="#prepare">4 고객 결정·발행 준비</a><a href="#log">실행 로그</a></nav>
+</div></header>
+<main class="wrap">
+
+  <section id="scout"><h2><span class="step">1</span>글감 정찰 <code>scout</code></h2>
+    <p class="lead">모델이 키워드를 발굴하면 엔진이 네이버 블로그 검색·데이터랩 응답으로 정찰하고 규칙으로 채점합니다.
+    키워드 12개 중 5개가 규칙에 걸려 탈락했습니다.</p>
+    <div class="table"><table><thead><tr><th>키워드</th><th class="n">블로그 문서 수</th><th>검색 추세</th><th class="n">점수</th><th>결과</th></tr></thead>
+    <tbody><tr><td>천연발효빵 보관법</td><td class="n">18,420</td><td>→ 보합</td><td class="n">91</td><td><span class="tag bad">✕ 중복</span><span class="why">발행 예정인 키워드와 겹침(&quot;천연발효빵 보관법&quot;)</span></td></tr>
+<tr><td>사워도우 데우는 법</td><td class="n">6,120</td><td>↗ 상승</td><td class="n">100</td><td><span class="tag ok">통과</span></td></tr>
+<tr><td>식빵 냉동 보관</td><td class="n">214,800</td><td>→ 보합</td><td class="n">65</td><td><span class="tag bad">✕ 경쟁 과열</span><span class="why">총 214800건 + 상위 5편 중 5편이 최근 30일 (신규 진입 난망)</span></td></tr>
+<tr><td>생일 케이크 예약 시기</td><td class="n">9,310</td><td>→ 보합</td><td class="n">68</td><td><span class="tag bad">✕ 중복</span><span class="why">발행 예정인 키워드와 겹침(&quot;생일 케이크 예약 시기&quot;)</span></td></tr>
+<tr><td>레터링 케이크 주문 팁</td><td class="n">23,500</td><td>↗ 상승</td><td class="n">80</td><td><span class="tag ok">통과</span></td></tr>
+<tr><td>통밀빵 고르는 법</td><td class="n">11,870</td><td>→ 보합</td><td class="n">68</td><td><span class="tag ok">통과</span></td></tr>
+<tr><td>비건 케이크 당일 픽업</td><td class="n">2</td><td>→ 보합</td><td class="n">70</td><td><span class="tag bad">✕ 소스 부족</span><span class="why">정찰 결과 2건 &lt; 최소 3건 (BE-11 팩트 파이프라인 성립 불가)</span></td></tr>
+<tr><td>바게트 냉동 보관</td><td class="n">8,840</td><td>↘ 하락</td><td class="n">83</td><td><span class="tag ok">통과</span></td></tr>
+<tr><td>어린이 생일 케이크 알레르기</td><td class="n">3,960</td><td>→ 보합</td><td class="n">69</td><td><span class="tag ok">통과</span></td></tr>
+<tr><td>빵 오래 보관하는 법</td><td class="n">187,300</td><td>↗ 상승</td><td class="n">55</td><td><span class="tag bad">✕ 경쟁 과열</span><span class="why">총 187300건 + 상위 5편 중 5편이 최근 30일 (신규 진입 난망)</span></td></tr>
+<tr><td>캄파뉴 먹는 법</td><td class="n">7,410</td><td>→ 보합</td><td class="n">69</td><td><span class="tag ok">통과</span></td></tr>
+<tr><td>케이크 픽업 시간 팁</td><td class="n">1,520</td><td>→ 보합</td><td class="n">70</td><td><span class="tag ok">통과</span></td></tr></tbody></table></div>
+    <h3>운영진에게 올린 승인 후보 4개</h3>
+    <ol class="proposals">
+    <li class="proposal"><div class="pn">1</div><div>
+      <strong>딱딱해진 사워도우, 5분 만에 되살리는 데우기 방법</strong>
+      <p>검색 추세가 오르는데 상위글이 1년 넘게 갱신되지 않았습니다. 퇴근길 직장인의 &quot;다음 날 딱딱해진다&quot; 고민과 맞닿아 있습니다.</p>
+      <p class="meta">키워드 사워도우 데우는 법 · 점수 100 · 블로그 문서 6,120건</p>
+    </div></li>
+    <li class="proposal"><div class="pn">2</div><div>
+      <strong>레터링 케이크 주문 전에 확인할 5가지</strong>
+      <p>기념일 준비 부모 칸이 비어 있고, 검색 추세가 상승 중입니다.</p>
+      <p class="meta">키워드 레터링 케이크 주문 팁 · 점수 80 · 블로그 문서 23,500건</p>
+    </div></li>
+    <li class="proposal"><div class="pn">3</div><div>
+      <strong>통밀빵 고를 때 성분표에서 먼저 볼 것</strong>
+      <p>경쟁이 적당하고 상위글이 오래돼 들어갈 틈이 있습니다.</p>
+      <p class="meta">키워드 통밀빵 고르는 법 · 점수 68 · 블로그 문서 11,870건</p>
+    </div></li>
+    <li class="proposal"><div class="pn">4</div><div>
+      <strong>아이 생일 케이크, 알레르기 확인은 이렇게</strong>
+      <p>총 문서 수가 적어 상위 노출 가능성이 큽니다. 다만 건강 표현은 법무 검토가 필요합니다.</p>
+      <p class="meta">키워드 어린이 생일 케이크 알레르기 · 점수 69 · 블로그 문서 3,960건</p>
+    </div></li></ol>
+    <h3>정찰 브리프</h3><blockquote>[데모 응답] 후보 12개를 정찰해 중복 2개, 소스 부족 1개, 경쟁 과열 2개를 걸렀습니다. 보관·데우기 같은 생활 정보는 상위글이 오래돼 틈이 있고, 기념일 케이크 쪽은 아직 다루지 않은 독자 칸입니다. 후보 4개를 올리니 운영진이 3개를 골라 주세요.</blockquote>
+  </section>
+
+  <section id="approval"><h2><span class="step">2</span>사람 승인</h2>
+    <div class="callout"><strong>승인 전 제작 시도 → 거부</strong><code>Week needs approved themes</code>
+    <p>엔진은 승인 기록이 없으면 모델을 한 번도 부르지 않습니다.</p></div>
+    <p class="lead">운영에서는 승인 웹 화면에서 받는 단계입니다. 데모는 후보 4개 중 3개를 승인한 기록을 스크립트로 남겼습니다.
+    승인 기록에는 그 시점의 후보 버전과 digest가 함께 들어가, 승인 뒤 후보가 바뀌면 제작이 거부됩니다.</p>
+    <dl class="kv"><dt>후보 버전</dt><dd><code>demo-2026-W49-c1</code></dd>
+    <dt>후보 digest</dt><dd><code>aa32ca962837…</code></dd>
+    <dt>승인자</dt><dd>demo-editor</dd></dl>
+    <ol class="plain"><li>딱딱해진 사워도우, 5분 만에 되살리는 데우기 방법 <span class="meta">발행 예정 2026-12-01</span></li><li>레터링 케이크 주문 전에 확인할 5가지 <span class="meta">발행 예정 2026-12-03</span></li><li>통밀빵 고를 때 성분표에서 먼저 볼 것 <span class="meta">발행 예정 2026-12-05</span></li></ol>
+  </section>
+  <section id="drafts"><h2><span class="step">3</span>원고 제작 <code>draft</code></h2>
+    <p class="lead">승인된 글감마다 BE-11부터 BE-73까지 13단계를 거칩니다. 단계 산출물마다 SHA-256 도장을 찍고,
+    인포그래픽은 PNG만 받지 않고 카드 원본 HTML을 Chromium으로 다시 그려 픽셀과 글자 넘침을 실측합니다.
+    발행 적격은 3축 게이트 통과, 팩트 오류 0건, 최종 검수 통과가 모두 참일 때만 붙습니다.</p>
+    
+  <article class="draft">
+    <a class="thumb" href="articles/1/index.html"><img src="articles/1/05.optimize/topic-92ffeae659_v01.1_41_images/01.png" alt="딱딱해진 사워도우, 5분 만에 되살리는 데우기 방법 인포그래픽 카드" width="196" height="196"></a>
+    <div class="body">
+      <h3><a href="articles/1/index.html">딱딱해진 사워도우, 5분 만에 되살리는 데우기 방법</a></h3>
+      <p class="meta">발행 예정 2026-12-01 · v01.1 · 키워드 사워도우 데우는 법</p>
+      <p><span class="tag ok strong">발행 적격</span><span class="tag ok">브랜드 톤 88점</span><span class="tag ok">사회적 리스크 통과</span><span class="tag ok">업종 규제 통과</span><span class="tag ok">팩트 오류 0건</span></p>
+      <details><summary>단계별 산출물 18개와 SHA-256 도장</summary>
+        <div class="table"><table><thead><tr><th>단계</th><th>파일</th><th class="n">바이트</th><th>SHA-256</th></tr></thead><tbody><tr><td>BE-11 경쟁글 수집</td><td><a href="articles/1/01.collect/topic-92ffeae659_v01.1_11_sources.md">topic-92ffeae659_v01.1_11_sources.md</a></td><td class="n">1,044</td><td><code>03af5126d2dd</code></td></tr>
+<tr><td>BE-21 팩트 추출</td><td><a href="articles/1/02.analyze/topic-92ffeae659_v01.1_21_facts.md">topic-92ffeae659_v01.1_21_facts.md</a></td><td class="n">422</td><td><code>b53f34155ef6</code></td></tr>
+<tr><td>BE-31 초안</td><td><a href="articles/1/04.write/topic-92ffeae659_v01.1_31_draft.md">topic-92ffeae659_v01.1_31_draft.md</a></td><td class="n">939</td><td><code>699b0fbfa380</code></td></tr>
+<tr><td>BE-33 윤문</td><td><a href="articles/1/04.write/topic-92ffeae659_v01.1_33_polish.md">topic-92ffeae659_v01.1_33_polish.md</a></td><td class="n">904</td><td><code>70beedea1f79</code></td></tr>
+<tr><td>BE-41 인포그래픽</td><td><a href="articles/1/05.optimize/topic-92ffeae659_v01.1_41_image_map.md">topic-92ffeae659_v01.1_41_image_map.md</a></td><td class="n">151</td><td><code>ea54addedff3</code></td></tr>
+<tr><td>BE-41 인포그래픽</td><td><a href="articles/1/05.optimize/topic-92ffeae659_v01.1_41_images/01.html">01.html</a></td><td class="n">1,272</td><td><code>1b8c08d1401b</code></td></tr>
+<tr><td>BE-41 인포그래픽</td><td><a href="articles/1/05.optimize/topic-92ffeae659_v01.1_41_images/01.png">01.png</a></td><td class="n">51,720</td><td><code>654aa512244e</code></td></tr>
+<tr><td>BE-51 모바일 줄바꿈</td><td><a href="articles/1/05.optimize/topic-92ffeae659_v01.1_51_mobile.md">topic-92ffeae659_v01.1_51_mobile.md</a></td><td class="n">759</td><td><code>b33c9fa6f03c</code></td></tr>
+<tr><td>BE-52 해시태그</td><td><a href="articles/1/05.optimize/topic-92ffeae659_v01.1_52_hashtags.md">topic-92ffeae659_v01.1_52_hashtags.md</a></td><td class="n">191</td><td><code>557fdce85ca1</code></td></tr>
+<tr><td>BE-65 마무리 블록</td><td><a href="articles/1/05.optimize/topic-92ffeae659_v01.1_65_blocks.md">topic-92ffeae659_v01.1_65_blocks.md</a></td><td class="n">241</td><td><code>46771f6639ea</code></td></tr>
+<tr><td>BE-32 팩트체크</td><td><a href="articles/1/06.review/topic-92ffeae659_v01.1_32_factcheck.md">topic-92ffeae659_v01.1_32_factcheck.md</a></td><td class="n">288</td><td><code>11e8aedc5ce7</code></td></tr>
+<tr><td>BE-71 이미지 감사</td><td><a href="articles/1/06.review/topic-92ffeae659_v01.1_71_card_geometry.json">topic-92ffeae659_v01.1_71_card_geometry.json</a></td><td class="n">3,285</td><td><code>dc447dfae4a0</code></td></tr>
+<tr><td>BE-71 이미지 감사</td><td><a href="articles/1/06.review/topic-92ffeae659_v01.1_71_image_audit.md">topic-92ffeae659_v01.1_71_image_audit.md</a></td><td class="n">737</td><td><code>f011b4c0df49</code></td></tr>
+<tr><td>BE-72 팩트 대조</td><td><a href="articles/1/06.review/topic-92ffeae659_v01.1_72_fact_audit.md">topic-92ffeae659_v01.1_72_fact_audit.md</a></td><td class="n">185</td><td><code>4ce7c96061b8</code></td></tr>
+<tr><td>BE-73 최종 검수</td><td><a href="articles/1/06.review/topic-92ffeae659_v01.1_73_final_qa.md">topic-92ffeae659_v01.1_73_final_qa.md</a></td><td class="n">114</td><td><code>7c977df18e8f</code></td></tr>
+<tr><td>BE-61 붙여넣기용 HTML</td><td><a href="articles/1/07.publish/topic-92ffeae659_v01.1_61_blog.html">topic-92ffeae659_v01.1_61_blog.html</a></td><td class="n">2,272</td><td><code>221f9b99aacd</code></td></tr>
+<tr><td>images-host </td><td><a href="articles/1/07.publish/topic-92ffeae659_v01.1_61_blog_r2.html">topic-92ffeae659_v01.1_61_blog_r2.html</a></td><td class="n">2,353</td><td><code>0d7ead830f5e</code></td></tr>
+<tr><td>images-host </td><td><a href="articles/1/07.publish/topic-92ffeae659_v01.1_61_blog_r2.json">topic-92ffeae659_v01.1_61_blog_r2.json</a></td><td class="n">1,091</td><td><code>c143fb7629b6</code></td></tr></tbody></table></div>
+      </details>
+    </div>
+  </article>
+
+  <article class="draft">
+    <a class="thumb" href="articles/2/index.html"><img src="articles/2/05.optimize/topic-db520168e7_v01.1_41_images/01.png" alt="레터링 케이크 주문 전에 확인할 5가지 인포그래픽 카드" width="196" height="196"></a>
+    <div class="body">
+      <h3><a href="articles/2/index.html">레터링 케이크 주문 전에 확인할 5가지</a></h3>
+      <p class="meta">발행 예정 2026-12-03 · v01.1 · 키워드 레터링 케이크 주문 팁</p>
+      <p><span class="tag ok strong">발행 적격</span><span class="tag ok">브랜드 톤 88점</span><span class="tag ok">사회적 리스크 통과</span><span class="tag ok">업종 규제 통과</span><span class="tag ok">팩트 오류 0건</span></p>
+      <details><summary>단계별 산출물 18개와 SHA-256 도장</summary>
+        <div class="table"><table><thead><tr><th>단계</th><th>파일</th><th class="n">바이트</th><th>SHA-256</th></tr></thead><tbody><tr><td>BE-11 경쟁글 수집</td><td><a href="articles/2/01.collect/topic-db520168e7_v01.1_11_sources.md">topic-db520168e7_v01.1_11_sources.md</a></td><td class="n">970</td><td><code>3472d296bf65</code></td></tr>
+<tr><td>BE-21 팩트 추출</td><td><a href="articles/2/02.analyze/topic-db520168e7_v01.1_21_facts.md">topic-db520168e7_v01.1_21_facts.md</a></td><td class="n">443</td><td><code>b518c2623948</code></td></tr>
+<tr><td>BE-31 초안</td><td><a href="articles/2/04.write/topic-db520168e7_v01.1_31_draft.md">topic-db520168e7_v01.1_31_draft.md</a></td><td class="n">758</td><td><code>dbe5a7a67109</code></td></tr>
+<tr><td>BE-33 윤문</td><td><a href="articles/2/04.write/topic-db520168e7_v01.1_33_polish.md">topic-db520168e7_v01.1_33_polish.md</a></td><td class="n">723</td><td><code>9fc814b96a03</code></td></tr>
+<tr><td>BE-41 인포그래픽</td><td><a href="articles/2/05.optimize/topic-db520168e7_v01.1_41_image_map.md">topic-db520168e7_v01.1_41_image_map.md</a></td><td class="n">148</td><td><code>a8bda5f5c38e</code></td></tr>
+<tr><td>BE-41 인포그래픽</td><td><a href="articles/2/05.optimize/topic-db520168e7_v01.1_41_images/01.html">01.html</a></td><td class="n">1,273</td><td><code>f1d16a72ccf9</code></td></tr>
+<tr><td>BE-41 인포그래픽</td><td><a href="articles/2/05.optimize/topic-db520168e7_v01.1_41_images/01.png">01.png</a></td><td class="n">51,313</td><td><code>4def2842b62c</code></td></tr>
+<tr><td>BE-51 모바일 줄바꿈</td><td><a href="articles/2/05.optimize/topic-db520168e7_v01.1_51_mobile.md">topic-db520168e7_v01.1_51_mobile.md</a></td><td class="n">581</td><td><code>993057597b79</code></td></tr>
+<tr><td>BE-52 해시태그</td><td><a href="articles/2/05.optimize/topic-db520168e7_v01.1_52_hashtags.md">topic-db520168e7_v01.1_52_hashtags.md</a></td><td class="n">183</td><td><code>b0785852cd65</code></td></tr>
+<tr><td>BE-65 마무리 블록</td><td><a href="articles/2/05.optimize/topic-db520168e7_v01.1_65_blocks.md">topic-db520168e7_v01.1_65_blocks.md</a></td><td class="n">233</td><td><code>eed8f8a05194</code></td></tr>
+<tr><td>BE-32 팩트체크</td><td><a href="articles/2/06.review/topic-db520168e7_v01.1_32_factcheck.md">topic-db520168e7_v01.1_32_factcheck.md</a></td><td class="n">309</td><td><code>1c6e82cddab5</code></td></tr>
+<tr><td>BE-71 이미지 감사</td><td><a href="articles/2/06.review/topic-db520168e7_v01.1_71_card_geometry.json">topic-db520168e7_v01.1_71_card_geometry.json</a></td><td class="n">3,285</td><td><code>8b0fa558bd2b</code></td></tr>
+<tr><td>BE-71 이미지 감사</td><td><a href="articles/2/06.review/topic-db520168e7_v01.1_71_image_audit.md">topic-db520168e7_v01.1_71_image_audit.md</a></td><td class="n">737</td><td><code>169dcc23a833</code></td></tr>
+<tr><td>BE-72 팩트 대조</td><td><a href="articles/2/06.review/topic-db520168e7_v01.1_72_fact_audit.md">topic-db520168e7_v01.1_72_fact_audit.md</a></td><td class="n">185</td><td><code>4ce7c96061b8</code></td></tr>
+<tr><td>BE-73 최종 검수</td><td><a href="articles/2/06.review/topic-db520168e7_v01.1_73_final_qa.md">topic-db520168e7_v01.1_73_final_qa.md</a></td><td class="n">114</td><td><code>b6789d227efb</code></td></tr>
+<tr><td>BE-61 붙여넣기용 HTML</td><td><a href="articles/2/07.publish/topic-db520168e7_v01.1_61_blog.html">topic-db520168e7_v01.1_61_blog.html</a></td><td class="n">2,056</td><td><code>3a7c32fd3f54</code></td></tr>
+<tr><td>images-host </td><td><a href="articles/2/07.publish/topic-db520168e7_v01.1_61_blog_r2.html">topic-db520168e7_v01.1_61_blog_r2.html</a></td><td class="n">2,137</td><td><code>c60581ae4851</code></td></tr>
+<tr><td>images-host </td><td><a href="articles/2/07.publish/topic-db520168e7_v01.1_61_blog_r2.json">topic-db520168e7_v01.1_61_blog_r2.json</a></td><td class="n">1,091</td><td><code>8dde038150d5</code></td></tr></tbody></table></div>
+      </details>
+    </div>
+  </article>
+
+  <article class="draft">
+    <a class="thumb" href="articles/3/index.html"><img src="articles/3/05.optimize/topic-8207bf3945_v01.1_41_images/01.png" alt="통밀빵 고를 때 성분표에서 먼저 볼 것 인포그래픽 카드" width="196" height="196"></a>
+    <div class="body">
+      <h3><a href="articles/3/index.html">통밀빵 고를 때 성분표에서 먼저 볼 것</a></h3>
+      <p class="meta">발행 예정 2026-12-05 · v01.1 · 키워드 통밀빵 고르는 법</p>
+      <p><span class="tag ok strong">발행 적격</span><span class="tag ok">브랜드 톤 88점</span><span class="tag ok">사회적 리스크 통과</span><span class="tag ok">업종 규제 통과</span><span class="tag ok">팩트 오류 0건</span></p>
+      <details><summary>단계별 산출물 18개와 SHA-256 도장</summary>
+        <div class="table"><table><thead><tr><th>단계</th><th>파일</th><th class="n">바이트</th><th>SHA-256</th></tr></thead><tbody><tr><td>BE-11 경쟁글 수집</td><td><a href="articles/3/01.collect/topic-8207bf3945_v01.1_11_sources.md">topic-8207bf3945_v01.1_11_sources.md</a></td><td class="n">857</td><td><code>f5aa2c2b739c</code></td></tr>
+<tr><td>BE-21 팩트 추출</td><td><a href="articles/3/02.analyze/topic-8207bf3945_v01.1_21_facts.md">topic-8207bf3945_v01.1_21_facts.md</a></td><td class="n">401</td><td><code>45f45fb74a65</code></td></tr>
+<tr><td>BE-31 초안</td><td><a href="articles/3/04.write/topic-8207bf3945_v01.1_31_draft.md">topic-8207bf3945_v01.1_31_draft.md</a></td><td class="n">707</td><td><code>bfe83962323e</code></td></tr>
+<tr><td>BE-33 윤문</td><td><a href="articles/3/04.write/topic-8207bf3945_v01.1_33_polish.md">topic-8207bf3945_v01.1_33_polish.md</a></td><td class="n">672</td><td><code>ce2fc80b8fa3</code></td></tr>
+<tr><td>BE-41 인포그래픽</td><td><a href="articles/3/05.optimize/topic-8207bf3945_v01.1_41_image_map.md">topic-8207bf3945_v01.1_41_image_map.md</a></td><td class="n">154</td><td><code>17cf53d7ff01</code></td></tr>
+<tr><td>BE-41 인포그래픽</td><td><a href="articles/3/05.optimize/topic-8207bf3945_v01.1_41_images/01.html">01.html</a></td><td class="n">1,272</td><td><code>527ecc0bb2c5</code></td></tr>
+<tr><td>BE-41 인포그래픽</td><td><a href="articles/3/05.optimize/topic-8207bf3945_v01.1_41_images/01.png">01.png</a></td><td class="n">51,158</td><td><code>8a436ed5a04d</code></td></tr>
+<tr><td>BE-51 모바일 줄바꿈</td><td><a href="articles/3/05.optimize/topic-8207bf3945_v01.1_51_mobile.md">topic-8207bf3945_v01.1_51_mobile.md</a></td><td class="n">524</td><td><code>0ace105b898d</code></td></tr>
+<tr><td>BE-52 해시태그</td><td><a href="articles/3/05.optimize/topic-8207bf3945_v01.1_52_hashtags.md">topic-8207bf3945_v01.1_52_hashtags.md</a></td><td class="n">165</td><td><code>7b224d79df44</code></td></tr>
+<tr><td>BE-65 마무리 블록</td><td><a href="articles/3/05.optimize/topic-8207bf3945_v01.1_65_blocks.md">topic-8207bf3945_v01.1_65_blocks.md</a></td><td class="n">215</td><td><code>536b46e76792</code></td></tr>
+<tr><td>BE-32 팩트체크</td><td><a href="articles/3/06.review/topic-8207bf3945_v01.1_32_factcheck.md">topic-8207bf3945_v01.1_32_factcheck.md</a></td><td class="n">267</td><td><code>a51c4006dd9b</code></td></tr>
+<tr><td>BE-71 이미지 감사</td><td><a href="articles/3/06.review/topic-8207bf3945_v01.1_71_card_geometry.json">topic-8207bf3945_v01.1_71_card_geometry.json</a></td><td class="n">3,285</td><td><code>bbe30e2a8da1</code></td></tr>
+<tr><td>BE-71 이미지 감사</td><td><a href="articles/3/06.review/topic-8207bf3945_v01.1_71_image_audit.md">topic-8207bf3945_v01.1_71_image_audit.md</a></td><td class="n">737</td><td><code>70b3c7c1c84a</code></td></tr>
+<tr><td>BE-72 팩트 대조</td><td><a href="articles/3/06.review/topic-8207bf3945_v01.1_72_fact_audit.md">topic-8207bf3945_v01.1_72_fact_audit.md</a></td><td class="n">185</td><td><code>4ce7c96061b8</code></td></tr>
+<tr><td>BE-73 최종 검수</td><td><a href="articles/3/06.review/topic-8207bf3945_v01.1_73_final_qa.md">topic-8207bf3945_v01.1_73_final_qa.md</a></td><td class="n">114</td><td><code>b6789d227efb</code></td></tr>
+<tr><td>BE-61 붙여넣기용 HTML</td><td><a href="articles/3/07.publish/topic-8207bf3945_v01.1_61_blog.html">topic-8207bf3945_v01.1_61_blog.html</a></td><td class="n">2,017</td><td><code>c2bfeab2e040</code></td></tr>
+<tr><td>images-host </td><td><a href="articles/3/07.publish/topic-8207bf3945_v01.1_61_blog_r2.html">topic-8207bf3945_v01.1_61_blog_r2.html</a></td><td class="n">2,098</td><td><code>598e732eb6a6</code></td></tr>
+<tr><td>images-host </td><td><a href="articles/3/07.publish/topic-8207bf3945_v01.1_61_blog_r2.json">topic-8207bf3945_v01.1_61_blog_r2.json</a></td><td class="n">1,091</td><td><code>55338ae6561f</code></td></tr></tbody></table></div>
+      </details>
+    </div>
+  </article>
+  </section>
+  <section id="prepare"><h2><span class="step">4</span>고객 결정과 발행 준비 <code>prepare</code></h2>
+    <ul class="plain"><li><span class="tag ok">사용</span> 딱딱해진 사워도우, 5분 만에 되살리는 데우기 방법 <span class="meta">결정 당시 digest <code>93b3668929ce…</code></span></li><li><span class="tag">보관</span> 나머지 2편은 다음 주에 다시 쓸 수 있게 남겨 둡니다.</li></ul>
+    <div class="callout ok"><strong>발행 준비 검사 통과 1편</strong>
+    <p>승인 기록, 고객 결정, 단계별 해시 도장, 카드 실측, 이미지 호스팅 확인이 모두 맞아야 통과합니다.</p></div>
+    <div class="callout"><strong>변조 감지 → 거부됨</strong>
+    <p>최종 HTML 끝에 공백 한 칸을 붙이고 다시 검사했습니다. 내용 해시가 고객이 결정할 때와 달라 발행 준비가 거부됐습니다.</p></div>
+  </section>
+  <section id="log"><h2>실행 로그</h2>
+    <p class="lead"><code>npm run sample</code>이 터미널에 찍은 내용 그대로입니다.</p>
+    <pre>blogkit 데모 — 가상 브랜드 &quot;sample-bakery&quot;, 2026-W49
+모델·네이버·이미지 호스팅 응답은 모두 examples/demo-adapter.cjs 의 가짜 데이터입니다.
+
+━━ 1. 글감 후보 발굴 (scout) ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+키워드 12개 정찰 → 탈락 5개
+
+  키워드                      블로그 문서 수  점수  결과
+  천연발효빵 보관법           18,420          91    ✖ 중복
+  사워도우 데우는 법          6,120           100   ✔ 통과
+  식빵 냉동 보관              214,800         65    ✖ 경쟁 과열
+  생일 케이크 예약 시기       9,310           68    ✖ 중복
+  레터링 케이크 주문 팁       23,500          80    ✔ 통과
+  통밀빵 고르는 법            11,870          68    ✔ 통과
+  비건 케이크 당일 픽업       2               70    ✖ 소스 부족
+  바게트 냉동 보관            8,840           83    ✔ 통과
+  어린이 생일 케이크 알레르기 3,960           69    ✔ 통과
+  빵 오래 보관하는 법         187,300         55    ✖ 경쟁 과열
+  캄파뉴 먹는 법              7,410           69    ✔ 통과
+  케이크 픽업 시간 팁         1,520           70    ✔ 통과
+
+승인 후보 4개:
+  1) 딱딱해진 사워도우, 5분 만에 되살리는 데우기 방법
+  2) 레터링 케이크 주문 전에 확인할 5가지
+  3) 통밀빵 고를 때 성분표에서 먼저 볼 것
+  4) 아이 생일 케이크, 알레르기 확인은 이렇게
+
+브리프: [데모 응답] 후보 12개를 정찰해 중복 2개, 소스 부족 1개, 경쟁 과열 2개를 걸렀습니다. 보관·데우기 같은 생활 정보는 상위글이 오래돼 틈이 있고, 기념일 케이크 쪽은 아직 다루지 않은 독자 칸입니다. 후보 4개를 올리니 운영진이 3개를 골라 주세요.
+
+━━ 2. 승인 전 제작 시도 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✔ 거부됨 — Week needs approved themes
+
+━━ 3. 운영진 승인 (사람이 하는 단계를 흉내) ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  승인 1) 딱딱해진 사워도우, 5분 만에 되살리는 데우기 방법  (발행 예정 2026-12-01)
+  승인 2) 레터링 케이크 주문 전에 확인할 5가지  (발행 예정 2026-12-03)
+  승인 3) 통밀빵 고를 때 성분표에서 먼저 볼 것  (발행 예정 2026-12-05)
+
+━━ 4. 원고 제작 (draft: BE-11 → BE-73) ━━━━━━━━━━━━━━━━━━━━━━
+  ✔ 딱딱해진 사워도우, 5분 만에 되살리는 데우기 방법
+      톤 88점 · 3축 통과 · 팩트 오류 0 · v01.1
+  ✔ 레터링 케이크 주문 전에 확인할 5가지
+      톤 88점 · 3축 통과 · 팩트 오류 0 · v01.1
+  ✔ 통밀빵 고를 때 성분표에서 먼저 볼 것
+      톤 88점 · 3축 통과 · 팩트 오류 0 · v01.1
+  (2.9초, 편마다 13단계 산출 + SHA-256 도장 + 카드 실측)
+
+━━ 5. 고객 결정 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  사용: 딱딱해진 사워도우, 5분 만에 되살리는 데우기 방법
+  보관: 나머지 2편 (다음 주에 재사용 가능)
+
+━━ 6. 발행 준비 검사 (prepare) ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ✔ 발행 준비 완료 1편
+
+━━ 7. 변조 감지 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ✔ 최종 HTML에 공백 한 칸 추가 → 내용 해시가 고객 결정 때와 달라 거부됨
+
+━━ 8. 결과물 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  결과 화면           examples/sample-run/index.html   ← npm start 또는 브라우저로 열어 보세요
+  글감 후보·승인 기록  output/brands/sample-bakery/weekly/2026-W49/themes.json
+  붙여넣기용 HTML     output/brands/sample-bakery/weekly/2026-W49/topic-92ffeae659/07.publish/topic-92ffeae659_v01.1_61_blog.html
+  인포그래픽 카드     output/brands/sample-bakery/weekly/2026-W49/topic-92ffeae659/05.optimize/topic-92ffeae659_v01.1_41_images/01.png
+  단계별 산출·도장     output/brands/sample-bakery/weekly/2026-W49/topic-92ffeae659/0*/</pre>
+  </section>
+</main>
+<footer class="wrap">blogkit 공개본 · 이 페이지는 <code>npm run sample</code>이 만든 정적 결과물입니다.</footer></body></html>

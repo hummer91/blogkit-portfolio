@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "status": "succeeded",
+  "step": "images-host",
+  "bytes": 2353,
+  "sha256": "0d7ead830f5e35d2fa03f6711fc93ee476c4f74d2dfb9e98d3b7dbcdc2660145",
+  "stampedAt": "2026-12-02T12:21:41.802Z"
+}

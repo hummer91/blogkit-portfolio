@@ -1,0 +1,21 @@
+{
+  "name": "blogkit-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "네이버 블로그 글감 추천·원고 작성 엔진 — 포트폴리오용 공개본",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "sample": "node scripts/sample.js",
+    "test": "node --test tests/unit/*.test.js"
+  },
+  "dependencies": {
+    "sharp": "^0.35.4"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

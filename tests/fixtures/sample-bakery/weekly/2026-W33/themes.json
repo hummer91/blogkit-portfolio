@@ -1,0 +1,209 @@
+{
+  "week": "2026-W33",
+  "goal_snapshot": {
+    "weekly_target": 2
+  },
+  "candidates": [
+    {
+      "title": "천연발효빵, 사 온 날부터 맛있게 보관하는 법",
+      "description": "실온·냉동 보관 기준과 다시 데우는 방법",
+      "keywords": [
+        "천연발효빵 보관법"
+      ],
+      "rationale": "퇴근길 직장인의 \"하루 만에 딱딱해진다\"는 고민에 바로 답합니다.",
+      "evidence": {
+        "score": 72,
+        "totalResults": 18420,
+        "topPosts": [
+          {
+            "keyword": "천연발효빵 보관법",
+            "title": "사워도우 보관 이렇게 하세요",
+            "postdate": "2025-11-02"
+          },
+          {
+            "keyword": "천연발효빵 보관법",
+            "title": "천연발효빵 냉동 보관 후기",
+            "postdate": "2025-06-14"
+          },
+          {
+            "keyword": "천연발효빵 보관법",
+            "title": "빵 보관법 총정리",
+            "postdate": "2024-12-20"
+          }
+        ],
+        "season": "absent",
+        "duplicate": false,
+        "unverified": false,
+        "keywords": [
+          {
+            "keyword": "천연발효빵 보관법",
+            "score": 72,
+            "totalResults": 18420,
+            "trend": "absent",
+            "flags": [
+              "stale_top"
+            ],
+            "cut": null,
+            "cut_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "title": "생일 케이크, 며칠 전에 예약해야 할까",
+      "description": "예약 시기·픽업·레터링 체크리스트",
+      "keywords": [
+        "생일 케이크 예약 시기"
+      ],
+      "rationale": "기념일 준비 부모 칸이 비어 있어 우선 채웁니다.",
+      "evidence": {
+        "score": 66,
+        "totalResults": 9310,
+        "topPosts": [
+          {
+            "keyword": "생일 케이크 예약 시기",
+            "title": "케이크 예약 언제 해야 할까",
+            "postdate": "2025-09-30"
+          },
+          {
+            "keyword": "생일 케이크 예약 시기",
+            "title": "주문 케이크 픽업 팁",
+            "postdate": "2025-03-11"
+          },
+          {
+            "keyword": "생일 케이크 예약 시기",
+            "title": "생일 케이크 고르는 법",
+            "postdate": "2024-10-05"
+          }
+        ],
+        "season": "absent",
+        "duplicate": false,
+        "unverified": false,
+        "keywords": [
+          {
+            "keyword": "생일 케이크 예약 시기",
+            "score": 66,
+            "totalResults": 9310,
+            "trend": "absent",
+            "flags": [
+              "stale_top"
+            ],
+            "cut": null,
+            "cut_reason": null
+          }
+        ]
+      }
+    }
+  ],
+  "brief": null,
+  "themes": [
+    {
+      "keyword": "천연발효빵 보관법",
+      "title": "천연발효빵, 사 온 날부터 맛있게 보관하는 법",
+      "position": 1,
+      "publish_date": "2026-08-10",
+      "search_intent": "how-to",
+      "content_type": "가이드",
+      "rationale": "퇴근길 직장인의 보관 고민에 답합니다.",
+      "evidence": {
+        "score": 72,
+        "totalResults": 18420,
+        "topPosts": [
+          {
+            "keyword": "천연발효빵 보관법",
+            "title": "사워도우 보관 이렇게 하세요",
+            "postdate": "2025-11-02"
+          },
+          {
+            "keyword": "천연발효빵 보관법",
+            "title": "천연발효빵 냉동 보관 후기",
+            "postdate": "2025-06-14"
+          },
+          {
+            "keyword": "천연발효빵 보관법",
+            "title": "빵 보관법 총정리",
+            "postdate": "2024-12-20"
+          }
+        ],
+        "season": "absent",
+        "duplicate": false,
+        "unverified": false,
+        "keywords": [
+          {
+            "keyword": "천연발효빵 보관법",
+            "score": 72,
+            "totalResults": 18420,
+            "trend": "absent",
+            "flags": [
+              "stale_top"
+            ],
+            "cut": null,
+            "cut_reason": null
+          }
+        ]
+      },
+      "source": "candidate"
+    },
+    {
+      "keyword": "생일 케이크 예약 시기",
+      "title": "생일 케이크, 며칠 전에 예약해야 할까",
+      "position": 2,
+      "publish_date": "2026-08-13",
+      "search_intent": "informational",
+      "content_type": "체크리스트",
+      "rationale": "기념일 준비 부모 칸을 채웁니다.",
+      "evidence": {
+        "score": 66,
+        "totalResults": 9310,
+        "topPosts": [
+          {
+            "keyword": "생일 케이크 예약 시기",
+            "title": "케이크 예약 언제 해야 할까",
+            "postdate": "2025-09-30"
+          },
+          {
+            "keyword": "생일 케이크 예약 시기",
+            "title": "주문 케이크 픽업 팁",
+            "postdate": "2025-03-11"
+          },
+          {
+            "keyword": "생일 케이크 예약 시기",
+            "title": "생일 케이크 고르는 법",
+            "postdate": "2024-10-05"
+          }
+        ],
+        "season": "absent",
+        "duplicate": false,
+        "unverified": false,
+        "keywords": [
+          {
+            "keyword": "생일 케이크 예약 시기",
+            "score": 66,
+            "totalResults": 9310,
+            "trend": "absent",
+            "flags": [
+              "stale_top"
+            ],
+            "cut": null,
+            "cut_reason": null
+          }
+        ]
+      },
+      "source": "candidate"
+    }
+  ],
+  "approval": {
+    "status": "approved",
+    "by": "editor",
+    "at": "2026-08-07T09:00:00.000Z",
+    "thread": "sample-approval-w33"
+  },
+  "selection": {
+    "slots": [
+      1
+    ],
+    "by": "customer",
+    "at": "2026-08-08T09:00:00.000Z"
+  },
+  "transitions": []
+}

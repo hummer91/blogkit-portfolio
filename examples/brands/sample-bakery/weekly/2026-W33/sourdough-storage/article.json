@@ -1,0 +1,64 @@
+{
+  "keyword": "천연발효빵 보관법",
+  "title": "천연발효빵, 사 온 날부터 맛있게 보관하는 법",
+  "position": 1,
+  "publish_date": "2026-08-10",
+  "version": "v01.1",
+  "gate": {
+    "passed": true,
+    "status": "ready_for_publish",
+    "verdict": {
+      "threshold": 80,
+      "axes": [
+        {
+          "axis": "brand_tone",
+          "label": "브랜드 톤 일관성",
+          "verdict": "pass",
+          "score": 88,
+          "score_based": true,
+          "reasons": [
+            {
+              "summary": "과장 없이 보관 기준을 설명함",
+              "detail": "기피 어휘 없이 온도와 기간 위주로 안내합니다.",
+              "evidence": "실온에서는 하루, 그 이상은 잘라서 냉동하는 편이 좋습니다."
+            }
+          ],
+          "fixes": [
+            {
+              "summary": "도입부에 손님이 자주 묻는 질문을 먼저 보여 줍니다.",
+              "detail": "공감형 도입이 톤 가이드와 더 잘 맞습니다.",
+              "expected": "도입 몰입도 향상"
+            }
+          ]
+        },
+        {
+          "axis": "social_risk",
+          "label": "사회적 리스크",
+          "verdict": "pass",
+          "score": null,
+          "score_based": false,
+          "reasons": [],
+          "fixes": []
+        }
+      ],
+      "evaluated_at": "2026-08-09T06:00:00.000Z",
+      "needs_review": false
+    },
+    "failed_axes": [],
+    "remediation": []
+  },
+  "factcheck": {
+    "errors": 0
+  },
+  "eligible": true,
+  "eligibility_reason": "gate.passed && BE-32 ERROR===0",
+  "files": {
+    "draft": "04.write/sourdough-storage_v01.1_31_draft.md",
+    "polish": "04.write/sourdough-storage_v01.1_33_polish.md",
+    "html": "07.publish/sourdough-storage_v01.1_61_blog.html",
+    "images": [
+      "05.optimize/sourdough-storage_v01.1_41_images/01.png"
+    ]
+  },
+  "published": null
+}

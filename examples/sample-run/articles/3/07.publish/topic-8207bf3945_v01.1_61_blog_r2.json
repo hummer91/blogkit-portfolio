@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "provider": "cloudflare-r2",
+  "bucket": "demo-bucket",
+  "public_base": "https://img.example.com",
+  "version": "v01.1",
+  "source_html": {
+    "path": "07.publish/topic-8207bf3945_v01.1_61_blog.html",
+    "sha256": "c2bfeab2e040f4695ceff4d087a179eeb27c233adae4d07ae5ac302c876b83fb"
+  },
+  "hosted_html": {
+    "path": "07.publish/topic-8207bf3945_v01.1_61_blog_r2.html",
+    "sha256": "598e732eb6a607658c1bee4ec90ffc2c7340551e448fc628ebef01bb6c1080a1"
+  },
+  "replaced_src_count": 1,
+  "images": [
+    {
+      "path": "05.optimize/topic-8207bf3945_v01.1_41_images/01.png",
+      "sha256": "8a436ed5a04da69ccb4c0c2484b4308331397cfa06270f8eb7f6ad241fa38823",
+      "bytes": 51158,
+      "key": "sample-bakery/2026-W49/topic-8207bf3945/8a436ed5a04da69ccb4c0c2484b4308331397cfa06270f8eb7f6ad241fa38823.png",
+      "url": "https://img.example.com/sample-bakery/2026-W49/topic-8207bf3945/8a436ed5a04da69ccb4c0c2484b4308331397cfa06270f8eb7f6ad241fa38823.png",
+      "uploaded_at": "2026-12-02T12:21:43.399Z",
+      "verified_at": "2026-12-02T12:21:43.399Z"
+    }
+  ]
+}

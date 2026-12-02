@@ -1,0 +1,6 @@
+# Scraped competitor posts stay out of git; the fact list keeps their links.
+weekly/*/*/01.collect/
+
+# Derived from brand.json / goals.json on every run.
+brand-config.json
+weekly/*/audience-vocabulary.md

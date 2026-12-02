@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "html": "05.optimize/topic-92ffeae659_v01.1_41_images/01.html",
+      "png": "05.optimize/topic-92ffeae659_v01.1_41_images/01.png",
+      "report": {
+        "passed": true,
+        "errors": [],
+        "measurements": {
+          "contract": {
+            "captureCssPixels": 393,
+            "pngPixels": 1572,
+            "deviceScaleFactor": 4,
+            "coordinateToleranceCssPixels": 1
+          },
+          "png": {
+            "format": "png",
+            "width": 1572,
+            "height": 1572,
+            "decoded": true,
+            "channels": 4
+          },
+          "dom": {
+            "captureCount": 1,
+            "cardCount": 1,
+            "barCount": 1,
+            "capture": {
+              "tag": "div",
+              "id": null,
+              "className": "capture",
+              "rect": {
+                "left": 0,
+                "top": 0,
+                "right": 393,
+                "bottom": 393,
+                "width": 393,
+                "height": 393
+              },
+              "visible": true,
+              "position": "static",
+              "overflowX": "visible",
+              "overflowY": "visible"
+            },
+            "card": {
+              "tag": "div",
+              "id": null,
+              "className": "card",
+              "rect": {
+                "left": 0,
+                "top": 0,
+                "right": 393,
+                "bottom": 393,
+                "width": 393,
+                "height": 393
+              },
+              "visible": true,
+              "position": "static",
+              "overflowX": "visible",
+              "overflowY": "visible"
+            },
+            "bar": {
+              "tag": "div",
+              "id": null,
+              "className": "bar",
+              "rect": {
+                "left": 0,
+                "top": 349,
+                "right": 393,
+                "bottom": 393,
+                "width": 393,
+                "height": 44
+              },
+              "visible": true,
+              "position": "static",
+              "overflowX": "visible",
+              "overflowY": "visible"
+            }
+          },
+          "text": {
+            "rangesChecked": 6,
+            "violations": 0
+          },
+          "boxes": {
+            "boxesChecked": 7,
+            "violations": 0
+          },
+          "linkage": {
+            "method": "DOM geometry + 4x dimensions + decoded RGBA pixel comparison + SHA-256 artifact digests",
+            "pixelComparison": "exact-rgba-match",
+            "pixelComparisonPolicy": "The supplied PNG must exactly match a fresh local 4x capture of .capture after metadata is ignored. Font or rasterisation drift is unmeasurable linkage and fails closed.",
+            "domCaptureCssPixels": 393,
+            "expectedPngDimensions": {
+              "width": 1572,
+              "height": 1572
+            },
+            "capturePng": {
+              "width": 1572,
+              "height": 1572,
+              "channels": 4
+            }
+          }
+        },
+        "htmlSha256": "1b8c08d1401b0baf82362227fd4c75791af98d343f9e1fd374854692db3d5b0a",
+        "pngSha256": "654aa512244ea25bf6f554c9bba4e785ceee6d4825ef80577a74d2fcbfbeed40"
+      }
+    }
+  ]
+}

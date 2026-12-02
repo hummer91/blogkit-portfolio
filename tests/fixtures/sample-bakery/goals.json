@@ -1,0 +1,67 @@
+{
+  "topic_category": "음식·레시피",
+  "target_keywords": [
+    "천연발효빵",
+    "주문 케이크"
+  ],
+  "weekly_target": 2,
+  "publish_weekdays": [
+    "mon",
+    "thu"
+  ],
+  "publish_time": "10:00",
+  "benchmark_urls": [],
+  "audiences": [
+    {
+      "definition": "퇴근길에 빵을 사 가는 30~40대 직장인",
+      "pain": "사 온 빵이 하루 만에 딱딱해져 버리는 일이 잦다",
+      "is_query_type": true,
+      "words_use": [
+        "보관법",
+        "저온 발효",
+        "데우기",
+        "냉동"
+      ],
+      "words_avoid": [
+        "무조건",
+        "최고",
+        "대박",
+        "완벽"
+      ],
+      "examples": [
+        "식빵 보관법",
+        "사워도우 데우는 법"
+      ]
+    },
+    {
+      "definition": "아이 생일·기념일 케이크를 준비하는 부모",
+      "pain": "원하는 날짜에 케이크를 받으려면 언제 예약해야 하는지 모른다",
+      "is_query_type": false,
+      "words_use": [
+        "예약",
+        "픽업",
+        "레터링",
+        "알레르기"
+      ],
+      "words_avoid": [
+        "당장",
+        "마감 임박"
+      ],
+      "examples": [
+        "생일 케이크 예약 시기"
+      ]
+    }
+  ],
+  "audience_matrix": {
+    "audiences": [
+      "퇴근길 직장인",
+      "기념일 준비 부모"
+    ],
+    "cell_states": {
+      "퇴근길 직장인::인식": "covered",
+      "퇴근길 직장인::비교": "gap",
+      "기념일 준비 부모::인식": "gap",
+      "기념일 준비 부모::비교": "gap"
+    }
+  }
+}
